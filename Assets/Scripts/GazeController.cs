@@ -7,6 +7,7 @@ public class GazeController : MonoBehaviour
     public float gazeTime = 5f;
     GazeTarget current;
     float timer;
+    bool done;
 
     void Update()
     {
@@ -17,9 +18,9 @@ public class GazeController : MonoBehaviour
             if (target != null && !target.CanUse()) target = null;
         }
 
-        if (target != current) { current = target; timer = 0f; }
+        if (target != current) { current = target; timer = 0f; done = false; }
 
-        if (current != null)
+        if (current != null && !done)
         {
             timer += Time.deltaTime;
             loader.enabled = true;
@@ -27,7 +28,7 @@ public class GazeController : MonoBehaviour
             if (timer >= gazeTime)
             {
                 current.onGazeComplete.Invoke();
-                timer = 0f;
+                done = true;
             }
         }
         else loader.enabled = false;

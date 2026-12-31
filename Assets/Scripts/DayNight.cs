@@ -27,8 +27,8 @@ public class DayNight : MonoBehaviour
         night = n;
         t = 0f;
         sun.enabled = !n;
-        moon.enabled = n;
-        foreach (var l in nightLights) l.enabled = n;
+        moon.gameObject.SetActive(n);
+        foreach (var l in nightLights) l.gameObject.SetActive(n);
         RenderSettings.ambientIntensity = n ? 0.3f : 1f;
     }
 }
