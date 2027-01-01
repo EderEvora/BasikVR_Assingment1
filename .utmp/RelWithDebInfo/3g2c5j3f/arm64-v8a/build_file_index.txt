@@ -1,0 +1,2 @@
+C:\Users\eder\Desktop\Eder_programs\4A_1S\RVA\assigment1\BasicVR_Assignment1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\eder\Desktop\Eder_programs\4A_1S\RVA\assigment1\BasicVR_Assignment1\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

@@ -21,13 +21,14 @@ public class DayNight : MonoBehaviour
         }
         else if (t >= nightTime) SetNight(false);
     }
-
-    void SetNight(bool n)
+        void SetNight(bool n)
     {
         night = n;
         t = 0f;
-        sun.enabled = !n;
+        sun.intensity = n ? 0.01f : 1f;
+        if (n) sun.transform.rotation = Quaternion.Euler(-90f, 0f, 0f);
         moon.gameObject.SetActive(n);
+        moon.transform.parent.GetComponent<Renderer>().enabled = n;
         foreach (var l in nightLights) l.gameObject.SetActive(n);
         RenderSettings.ambientIntensity = n ? 0.3f : 1f;
     }

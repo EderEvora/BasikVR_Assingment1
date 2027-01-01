@@ -1,0 +1,5 @@
+C:/Users/eder/Desktop/Eder_programs/4A_1S/RVA/assigment1/BasicVR_Assignment1/.utmp/RelWithDebInfo/3g2c5j3f/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/eder/Desktop/Eder_programs/4A_1S/RVA/assigment1/BasicVR_Assignment1/.utmp/RelWithDebInfo/3g2c5j3f/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/eder/Desktop/Eder_programs/4A_1S/RVA/assigment1/BasicVR_Assignment1/.utmp/RelWithDebInfo/3g2c5j3f/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/eder/Desktop/Eder_programs/4A_1S/RVA/assigment1/BasicVR_Assignment1/.utmp/RelWithDebInfo/3g2c5j3f/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/eder/Desktop/Eder_programs/4A_1S/RVA/assigment1/BasicVR_Assignment1/.utmp/RelWithDebInfo/3g2c5j3f/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
